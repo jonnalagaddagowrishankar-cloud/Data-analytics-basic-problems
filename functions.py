@@ -225,3 +225,9 @@ def checkpositive(num):
            print("Contains Negative Numbers")
 
 checkpositive([10,-20,30])    
+
+print("Practising GIT and GIT HUB")
+
+
+
+print("Hello")

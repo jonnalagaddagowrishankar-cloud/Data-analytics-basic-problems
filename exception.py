@@ -6,7 +6,7 @@ try:
     print(10/0)
 except:
     print("An error occured")
-
+ 
 # 2. Handle ZeroDivisionError
 try:
     a = 10
@@ -83,7 +83,6 @@ try:
     print(file.read())
 except:
     print("File doesn't Exist")
-
 # 12. Handle multiple exceptions in one except block
 try:
     a = int(input("Enter a number:",))
